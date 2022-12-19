@@ -1,4 +1,7 @@
-# Requirements draft
+# AppOintment
+
+### Description
+An offline appointment scheduling app made with Flutter, 
 
 ### General
 1. The app shall be able to run on a Windows and Web platform
