@@ -14,7 +14,7 @@ An offline appointment scheduling app made with Flutter,
    1. - [x] The app shall allow the view of clients details
    1. - [x] The app shall allow the search of clients by name
 ### Appointments
-   1. - [ ] [The app shall allow the creation of new appointments specifying its date time range](../../issues/25)
+   1. - [ ] [The app shall allow the creation of new appointments specifying its date time range](https://github.com/AndreTerra5348/appointment/issues/25)
    1. - [ ] The app shall allow the update of appointments
    1. - [ ] The app shall allow the deletion of appointments
    1. - [ ] The app shall allow the view of appointments details
